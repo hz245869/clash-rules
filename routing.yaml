@@ -1,0 +1,6 @@
+rules:
+  - GEOIP,PRIVATE,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,10086.cn,DIRECT
+  - DOMAIN-SUFFIX,cmecloud.cn,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT
